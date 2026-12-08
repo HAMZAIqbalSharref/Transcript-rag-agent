@@ -1,0 +1,11 @@
+# Stages 1-3 are stdlib only. Stage 4 is the first stage with third-party
+# dependencies, because embeddings and a vector database cannot be written from
+# scratch in an afternoon.
+#
+#   pip install -r requirements.txt
+#
+# ChromaDB: embedded vector store (like SQLite, but for vectors). No server.
+# fastembed: ONNX-runtime embedding inference. No PyTorch, no GPU, no API key -
+#            it downloads the model weights once (~130 MB) and runs on CPU.
+chromadb>=1.5,<2
+fastembed>=0.9,<1

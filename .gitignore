@@ -1,0 +1,14 @@
+# Generated database: derived from the transcripts, rebuildable, never committed.
+data/
+*.db
+*.db-journal
+*.db-wal
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets (added in Stage 3)
+.env
